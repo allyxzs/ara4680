@@ -1,0 +1,10 @@
+name: ara4680
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Home Internet of Things Planner — Local home internet of things planner with goals, tasks, deadlines and on-device reminders (ARA 4680, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4680:
+    main: src/main.cr
