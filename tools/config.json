@@ -1,0 +1,33 @@
+{
+ "n": 4680,
+ "name": "Home Internet of Things Planner",
+ "function": "Local home internet of things planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ffd166",
+ "layout": "orbit",
+ "port": 46800,
+ "defaults": [
+  32.0,
+  8.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  15.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned IoT devices",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"10\" fill=\"#ffd166\"/><circle cx=\"30\" cy=\"36\" r=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\"/><circle cx=\"92\" cy=\"40\" r=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\"/><circle cx=\"36\" cy=\"90\" r=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\"/><circle cx=\"90\" cy=\"88\" r=\"7\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"5\"/><path d=\"M37 41 L51 53 M85 45 L68 54 M42 84 L52 67 M83 82 L67 67\" stroke=\"#ffd166\" stroke-width=\"4\"/></svg>"
+}
